@@ -1,0 +1,23 @@
+{
+  "name": "bun-hono",
+  "scripts": {
+    "dev": "bun run --hot src/index.ts",
+    "db:generate": "drizzle-kit generate",
+    "db:migrate": "drizzle-kit migrate",
+    "db:push": "drizzle-kit push",
+    "db:studio": "drizzle-kit studio",
+    "auth:generate": "better-auth generate --output ./src/db/auth.schema.ts --config ./src/auth/index.ts"
+  },
+  "dependencies": {
+    "better-auth": "^1.4.5",
+    "drizzle-orm": "^0.44.7",
+    "hono": "^4.10.7"
+  },
+  "devDependencies": {
+    "@better-auth/cli": "^1.4.5",
+    "@types/bun": "latest",
+    "dotenv": "^17.2.3",
+    "drizzle-kit": "^0.31.7",
+    "postgres": "^3.4.7"
+  }
+}
